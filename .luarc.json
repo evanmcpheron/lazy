@@ -1,0 +1,4 @@
+{
+  "workspace.ignoreDir": [".git", "pack", "vendor", "node_modules"],
+  "diagnostics.workspaceDelay": -1
+}

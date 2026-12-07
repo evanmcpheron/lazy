@@ -1,0 +1,6 @@
+git:
+  autoFetch: false
+update:
+  method: never
+os:
+  editPreset: nvim-remote

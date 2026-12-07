@@ -1,0 +1,20 @@
+{
+  "vendor/grammars/tree-sitter-javascript/LICENSE": "https://raw.githubusercontent.com/tree-sitter/tree-sitter-javascript/58404d8cf191d69f2674a8fd507bd5776f46cb11/LICENSE",
+  "vendor/grammars/tree-sitter-javascript/src/parser.c": "https://raw.githubusercontent.com/tree-sitter/tree-sitter-javascript/58404d8cf191d69f2674a8fd507bd5776f46cb11/src/parser.c",
+  "vendor/grammars/tree-sitter-javascript/src/scanner.c": "https://raw.githubusercontent.com/tree-sitter/tree-sitter-javascript/58404d8cf191d69f2674a8fd507bd5776f46cb11/src/scanner.c",
+  "vendor/grammars/tree-sitter-javascript/src/tree_sitter/alloc.h": "https://raw.githubusercontent.com/tree-sitter/tree-sitter-javascript/58404d8cf191d69f2674a8fd507bd5776f46cb11/src/tree_sitter/alloc.h",
+  "vendor/grammars/tree-sitter-javascript/src/tree_sitter/array.h": "https://raw.githubusercontent.com/tree-sitter/tree-sitter-javascript/58404d8cf191d69f2674a8fd507bd5776f46cb11/src/tree_sitter/array.h",
+  "vendor/grammars/tree-sitter-javascript/src/tree_sitter/parser.h": "https://raw.githubusercontent.com/tree-sitter/tree-sitter-javascript/58404d8cf191d69f2674a8fd507bd5776f46cb11/src/tree_sitter/parser.h",
+  "vendor/grammars/tree-sitter-typescript/LICENSE": "https://raw.githubusercontent.com/tree-sitter/tree-sitter-typescript/75b3874edb2dc714fb1fd77a32013d0f8699989f/LICENSE",
+  "vendor/grammars/tree-sitter-typescript/common/scanner.h": "https://raw.githubusercontent.com/tree-sitter/tree-sitter-typescript/75b3874edb2dc714fb1fd77a32013d0f8699989f/common/scanner.h",
+  "vendor/grammars/tree-sitter-typescript/tsx/src/parser.c": "https://raw.githubusercontent.com/tree-sitter/tree-sitter-typescript/75b3874edb2dc714fb1fd77a32013d0f8699989f/tsx/src/parser.c",
+  "vendor/grammars/tree-sitter-typescript/tsx/src/scanner.c": "https://raw.githubusercontent.com/tree-sitter/tree-sitter-typescript/75b3874edb2dc714fb1fd77a32013d0f8699989f/tsx/src/scanner.c",
+  "vendor/grammars/tree-sitter-typescript/tsx/src/tree_sitter/alloc.h": "https://raw.githubusercontent.com/tree-sitter/tree-sitter-typescript/75b3874edb2dc714fb1fd77a32013d0f8699989f/tsx/src/tree_sitter/alloc.h",
+  "vendor/grammars/tree-sitter-typescript/tsx/src/tree_sitter/array.h": "https://raw.githubusercontent.com/tree-sitter/tree-sitter-typescript/75b3874edb2dc714fb1fd77a32013d0f8699989f/tsx/src/tree_sitter/array.h",
+  "vendor/grammars/tree-sitter-typescript/tsx/src/tree_sitter/parser.h": "https://raw.githubusercontent.com/tree-sitter/tree-sitter-typescript/75b3874edb2dc714fb1fd77a32013d0f8699989f/tsx/src/tree_sitter/parser.h",
+  "vendor/grammars/tree-sitter-typescript/typescript/src/parser.c": "https://raw.githubusercontent.com/tree-sitter/tree-sitter-typescript/75b3874edb2dc714fb1fd77a32013d0f8699989f/typescript/src/parser.c",
+  "vendor/grammars/tree-sitter-typescript/typescript/src/scanner.c": "https://raw.githubusercontent.com/tree-sitter/tree-sitter-typescript/75b3874edb2dc714fb1fd77a32013d0f8699989f/typescript/src/scanner.c",
+  "vendor/grammars/tree-sitter-typescript/typescript/src/tree_sitter/alloc.h": "https://raw.githubusercontent.com/tree-sitter/tree-sitter-typescript/75b3874edb2dc714fb1fd77a32013d0f8699989f/typescript/src/tree_sitter/alloc.h",
+  "vendor/grammars/tree-sitter-typescript/typescript/src/tree_sitter/array.h": "https://raw.githubusercontent.com/tree-sitter/tree-sitter-typescript/75b3874edb2dc714fb1fd77a32013d0f8699989f/typescript/src/tree_sitter/array.h",
+  "vendor/grammars/tree-sitter-typescript/typescript/src/tree_sitter/parser.h": "https://raw.githubusercontent.com/tree-sitter/tree-sitter-typescript/75b3874edb2dc714fb1fd77a32013d0f8699989f/typescript/src/tree_sitter/parser.h"
+}

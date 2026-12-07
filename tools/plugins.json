@@ -1,0 +1,152 @@
+{
+  "blink.cmp": {
+    "revision": "78336bc89ee5365633bcf754d93df01678b5c08f",
+    "repository": "https://github.com/saghen/blink.cmp",
+    "directory": "pack/work/start/blink.cmp"
+  },
+  "bufferline.nvim": {
+    "revision": "655133c3b4c3e5e05ec549b9f8cc2894ac6f51b3",
+    "repository": "https://github.com/akinsho/bufferline.nvim",
+    "directory": "pack/work/start/bufferline.nvim"
+  },
+  "catppuccin": {
+    "revision": "edefef779ab08ce1a4a404713e3012b0d202bd35",
+    "repository": "https://github.com/catppuccin/nvim",
+    "directory": "pack/work/start/catppuccin"
+  },
+  "conform.nvim": {
+    "revision": "016802de402556da54c36bd7359b441266b01cdd",
+    "repository": "https://github.com/stevearc/conform.nvim",
+    "directory": "pack/work/start/conform.nvim"
+  },
+  "flash.nvim": {
+    "revision": "b6346946d10d07998efee029fb0f7a593806d0cd",
+    "repository": "https://github.com/folke/flash.nvim",
+    "directory": "pack/work/start/flash.nvim"
+  },
+  "friendly-snippets": {
+    "revision": "6cd7280adead7f586db6fccbd15d2cac7e2188b9",
+    "repository": "https://github.com/rafamadriz/friendly-snippets",
+    "directory": "pack/work/start/friendly-snippets"
+  },
+  "gitsigns.nvim": {
+    "revision": "5be654f2232c10ddcad19c1607a67b6b4b78fc29",
+    "repository": "https://github.com/lewis6991/gitsigns.nvim",
+    "directory": "pack/work/start/gitsigns.nvim"
+  },
+  "grug-far.nvim": {
+    "revision": "11595bf747edc270bce2069d1020502ad4ae56cf",
+    "repository": "https://github.com/MagicDuck/grug-far.nvim",
+    "directory": "pack/work/start/grug-far.nvim"
+  },
+  "lazydev.nvim": {
+    "revision": "ff2cbcba459b637ec3fd165a2be59b7bbaeedf0d",
+    "repository": "https://github.com/folke/lazydev.nvim",
+    "directory": "pack/work/start/lazydev.nvim"
+  },
+  "lualine.nvim": {
+    "revision": "221ce6b2d999187044529f49da6554a92f740a96",
+    "repository": "https://github.com/nvim-lualine/lualine.nvim",
+    "directory": "pack/work/start/lualine.nvim"
+  },
+  "mason-lspconfig.nvim": {
+    "revision": "9d28935aa95fa6c1dc7c4d6747f101a72a8a4bec",
+    "repository": "https://github.com/mason-org/mason-lspconfig.nvim",
+    "directory": "pack/work/start/mason-lspconfig.nvim"
+  },
+  "mason.nvim": {
+    "revision": "2a6940af80375532e5e9e7c1f2fc6319a1b7a69d",
+    "repository": "https://github.com/mason-org/mason.nvim",
+    "directory": "pack/work/start/mason.nvim"
+  },
+  "mini.ai": {
+    "revision": "25248c6aa002391936a6200f12d1466015987133",
+    "repository": "https://github.com/nvim-mini/mini.ai",
+    "directory": "pack/work/start/mini.ai"
+  },
+  "mini.icons": {
+    "revision": "98faae31e9be1cc054ae63485e58ceb185efcad0",
+    "repository": "https://github.com/nvim-mini/mini.icons",
+    "directory": "pack/work/start/mini.icons"
+  },
+  "mini.pairs": {
+    "revision": "b1c5a726921b7a8c9321e9a7a208aa0571de5810",
+    "repository": "https://github.com/nvim-mini/mini.pairs",
+    "directory": "pack/work/start/mini.pairs"
+  },
+  "noice.nvim": {
+    "revision": "7bfd942445fb63089b59f97ca487d605e715f155",
+    "repository": "https://github.com/folke/noice.nvim",
+    "directory": "pack/work/start/noice.nvim"
+  },
+  "nui.nvim": {
+    "revision": "a25dd472316d806eb38a5dd667c2e40da5570c75",
+    "repository": "https://github.com/MunifTanjim/nui.nvim",
+    "directory": "pack/work/start/nui.nvim"
+  },
+  "nvim-lint": {
+    "revision": "9b99aad869102ac01775187abd8d49017b148612",
+    "repository": "https://github.com/mfussenegger/nvim-lint",
+    "directory": "pack/work/start/nvim-lint"
+  },
+  "nvim-lspconfig": {
+    "revision": "fbaef6156f9ad65790931ab543ab1dfec57bbec7",
+    "repository": "https://github.com/neovim/nvim-lspconfig",
+    "directory": "pack/work/start/nvim-lspconfig"
+  },
+  "nvim-treesitter": {
+    "revision": "64f4755b9d6ea9008265b09eb79fd91727311682",
+    "repository": "https://github.com/nvim-treesitter/nvim-treesitter",
+    "directory": "pack/work/start/nvim-treesitter"
+  },
+  "nvim-treesitter-textobjects": {
+    "revision": "898ee307df58f854d11cd7edd06472574d48014e",
+    "repository": "https://github.com/nvim-treesitter/nvim-treesitter-textobjects",
+    "directory": "pack/work/start/nvim-treesitter-textobjects"
+  },
+  "nvim-ts-autotag": {
+    "revision": "88c1453db4ba7dd24131086fe51fdf74e587d275",
+    "repository": "https://github.com/windwp/nvim-ts-autotag",
+    "directory": "pack/work/start/nvim-ts-autotag"
+  },
+  "persistence.nvim": {
+    "revision": "b20b2a7887bd39c1a356980b45e03250f3dce49c",
+    "repository": "https://github.com/folke/persistence.nvim",
+    "directory": "pack/work/start/persistence.nvim"
+  },
+  "plenary.nvim": {
+    "revision": "74b06c6c75e4eeb3108ec01852001636d85a932b",
+    "repository": "https://github.com/nvim-lua/plenary.nvim",
+    "directory": "pack/work/start/plenary.nvim"
+  },
+  "snacks.nvim": {
+    "revision": "882c996cf28183f4d63640de0b4c02ec886d01f2",
+    "repository": "https://github.com/folke/snacks.nvim",
+    "directory": "pack/work/start/snacks.nvim"
+  },
+  "todo-comments.nvim": {
+    "revision": "31e3c38ce9b29781e4422fc0322eb0a21f4e8668",
+    "repository": "https://github.com/folke/todo-comments.nvim",
+    "directory": "pack/work/start/todo-comments.nvim"
+  },
+  "tokyonight.nvim": {
+    "revision": "cdc07ac78467a233fd62c493de29a17e0cf2b2b6",
+    "repository": "https://github.com/folke/tokyonight.nvim",
+    "directory": "pack/work/start/tokyonight.nvim"
+  },
+  "trouble.nvim": {
+    "revision": "bd67efe408d4816e25e8491cc5ad4088e708a69a",
+    "repository": "https://github.com/folke/trouble.nvim",
+    "directory": "pack/work/start/trouble.nvim"
+  },
+  "ts-comments.nvim": {
+    "revision": "a59d6092213447450191122c9346f309161504cb",
+    "repository": "https://github.com/folke/ts-comments.nvim",
+    "directory": "pack/work/start/ts-comments.nvim"
+  },
+  "which-key.nvim": {
+    "revision": "3aab2147e74890957785941f0c1ad87d0a44c15a",
+    "repository": "https://github.com/folke/which-key.nvim",
+    "directory": "pack/work/start/which-key.nvim"
+  }
+}
