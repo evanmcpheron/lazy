@@ -1,0 +1,10 @@
+{
+  "name": "nvim-work-config",
+  "private": true,
+  "dependencies": {
+    "@vtsls/language-server": "0.3.0",
+    "tree-sitter-javascript": "0.25.0",
+    "tree-sitter-typescript": "0.23.2",
+    "typescript": "5.9.3"
+  }
+}

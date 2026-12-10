@@ -2,18 +2,27 @@
 
 | Filetype | LSP and SDK | Format on save and Space c f | Diagnostics |
 |---|---|---|---|
-| TypeScript, TSX, JavaScript, JSX | `vtsls` 0.3.0 running on Node.js ≥18. A project SDK takes priority, including one hoisted above a nested package. Bundled fallback is TypeScript 5.9.3. | Conform routes the request to vtsls. Project TypeScript settings apply. | vtsls, including compiler and suggestion diagnostics. Project types such as React Native's must already exist. |
+| TypeScript, TSX, JavaScript, JSX | `vtsls` 0.3.0 running on Node.js ≥18. A project SDK takes priority, including one hoisted above a nested package. The config-local fallback is TypeScript 5.9.3. | Conform routes the request to vtsls. Project TypeScript settings apply. | vtsls, including compiler and suggestion diagnostics. Project types such as React Native's must already exist. |
 | Lua | `lua_ls` (LuaLS 3.18.2). LazyDev adds definitions from the local Neovim runtime and modules as they are referenced. | StyLua 2.5.2 if available, otherwise LuaLS formatting if attached. | LuaLS |
 | sh | No configured LSP | shfmt 3.13.1 if available | ShellCheck 0.11.0 if available |
 | fish | No configured LSP | Installed fish_indent | Installed fish, via nvim-lint |
 
 Conform runs one provider for each format operation. Use `:ConformInfo` for its view of the current buffer. `Space u f` toggles global automatic formatting and `Space u F` toggles it for the buffer. Manual formatting works with automatic formatting disabled. `Space c F` formats injected languages in a selection where a parser, injection query and formatter exist. ShellCheck integration extends the reference's fish-only lint configuration. TS/JS lint from ESLint and formatting from Prettier are optional extras outside this build.
 
+## Install the Node packages
+
+From the Neovim config directory (the folder containing `init.lua` and `package-lock.json`), run the following command after checkout and whenever the lockfile changes.
+
+```sh
+npm ci
+```
+
+In Windows PowerShell, use `npm.cmd ci` to invoke npm’s command shim. This installs vtsls, the fallback TypeScript SDK and the Tree-sitter parser sources in the config’s `node_modules/`. Neovim starts vtsls directly with Node and can run offline after setup. Automatic acquisition of typings is disabled. For the optional Windows parser build, see [Local tools and syntax](LOCALTOOLS.md#native-windows-parsers).
+
 ## Windows prerequisites
 
 - Use an approved native Node executable, tested with Node 22.22.0 on Linux. The server accepts Node 18 or newer. `Get-Command node.exe` checks discovery. The editor launches an argv array containing the executable, a full local JS path and `--stdio`. npm's vtsls.cmd, PowerShell quoting, PATH additions for npm and global npm packages aren't required. To select a non-PATH Node executable, set `$env:NVIM_NODE = 'C:\Approved Tools\node.exe'` before launch. Use the actual path on your machine.
 - For Lua, install-free discovery requires an already approved LuaLS distribution for your platform. The tested release's Windows x64 package is `lua-language-server-3.18.2-win32-x64.zip`. Use the existing `bin\lua-language-server.exe` with its sibling resources intact. `$env:NVIM_LUA_LS = 'C:\Approved Tools\LuaLS\bin\lua-language-server.exe'` selects it explicitly. On Windows an existing Mason installation may supply the executable from its package directory, even if its bin directory contains a .cmd shim. The editor reports a missing runtime or Lua server once when opening a relevant file.
-- All packages for the published vtsls runtime are in `vendor/vtsls`. The npm package versions and copy sources appear in `tools/language-sources.json` and the deployment manifest. Generated upstream JavaScript, licenses, notices, standard libraries and diagnostic translations are plain text. No npm operation runs. vtsls receives `typescript.disableAutomaticTypeAcquisition = true` to disable npm acquisition of typings.
 - TSX and Lua Tree-sitter parsers are independent of LSP. See `docs/LOCALTOOLS.md`. No native Blink matcher is needed. The pinned Blink downloader returns immediately for the explicitly selected Lua implementation, before inspecting versions or looking up any release. Binary download is also disabled.
 
 ## Verify in the editor
@@ -26,9 +35,9 @@ Conform runs one provider for each format operation. Use `:ConformInfo` for its 
 
 If only buffer words appear, inspect the client and project root before checking Blink. Use `:LspLog` for launch errors. Explicit executable paths must identify a runnable native binary, with no enclosing quotes stored in the variable. For a missing React type, check the project's own SDK, tsconfig, dependencies and declarations. Ignore files and the search backend do not control TypeScript's project membership.
 
-## Pinned published Node packages
+## Pinned language server packages
 
-The module loader resolves this flat dependency tree relative to the bundled vtsls entry point. The deployment manifest identifies individual files. The published `@vscode/l10n` package omits its license file, so the copy includes the license from its source repository.
+The config’s `package-lock.json` records the registry tarball and integrity hash for each dependency.
 
 | npm package | Version | License |
 |---|---|---|
@@ -50,7 +59,7 @@ The module loader resolves this flat dependency tree relative to the bundled vts
 
 ## Verified on Linux
 
-The full cold-start test passed on WSL2 x86-64 with Neovim 0.11.6 and Node 22.22.0. TSX opened with `vtsls` rooted at `/tmp/nvim language checks 96s_c1fz/projects/client app`. A real projectInfo response included the hoisted workspace SDK's library files. All workspace tsserver workers had `--disableAutomaticTypingAcquisition` in their process arguments. The JSX fixture without a project marker attached to a single vtsls at `/tmp/nvim language checks 96s_c1fz/plain jsx`, using the bundled SDK's library files.
+The full cold-start test passed on WSL2 x86-64 with Neovim 0.11.6 and Node 22.22.0. TSX opened with `vtsls` rooted at `/tmp/nvim language checks 96s_c1fz/projects/client app`. A real projectInfo response included the hoisted workspace SDK's library files. All workspace tsserver workers had `--disableAutomaticTypingAcquisition` in their process arguments. The JSX fixture without a project marker attached to a single vtsls at `/tmp/nvim language checks 96s_c1fz/plain jsx`, using the config-local SDK's library files.
 
 Typing `catalog.` automatically displayed the previously absent `stellarBeacon` property. The test confirmed Blink's `lsp` source, documentation window and insertion after Enter. TS2322, cross-file `gd`, references, hover, signature help, organize-imports action, edits in both modules during rename and vtsls formatting on save passed. A JS friendly-snippets entry expanded and moved both forward and back across its fields.
 

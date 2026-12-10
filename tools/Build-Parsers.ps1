@@ -16,7 +16,7 @@ if (!$cc) {
     throw 'Provide an approved native Windows C compiler matching Neovim, or set NVIM_WORK_SITE to a site containing prebuilt parser DLLs.'
 }
 $config = Split-Path -Parent $PSScriptRoot
-$grammar = Join-Path $config 'vendor\grammars'
+$grammar = Join-Path $config 'node_modules'
 $src = [ordered]@{
     typescript = 'tree-sitter-typescript\typescript\src'
     tsx = 'tree-sitter-typescript\tsx\src'
@@ -30,6 +30,9 @@ try {
     foreach ($name in $src.Keys) {
         $include = Join-Path $grammar $src[$name]
         $parser = Join-Path $include 'parser.c'
+        if (!(Test-Path -LiteralPath $parser)) {
+            throw "Missing parser source $parser. Run npm ci in $config before building the parsers."
+        }
         $scanner = Join-Path $include 'scanner.c'
         $output = Join-Path $build "$name.dll"
         if ($cc.Name -in @('cl.exe', 'clang-cl.exe')) {

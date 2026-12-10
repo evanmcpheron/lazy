@@ -66,8 +66,13 @@ end
 
 local function setup_servers()
   local node = executable("NVIM_NODE", "node")
-  if node then
-    local script = vim.fs.joinpath(vim.fn.stdpath("config"), "vendor", "vtsls", "bin", "vtsls.js")
+  local config_dir = vim.fn.stdpath("config")
+  local script = vim.fs.joinpath(config_dir, "node_modules", "@vtsls", "language-server", "bin", "vtsls.js")
+  if not node then
+    missing(ts_filetypes, "TypeScript LSP requires Node.js 18+ on PATH or NVIM_NODE set to node.exe.")
+  elseif vim.fn.filereadable(script) == 0 then
+    missing(ts_filetypes, "To enable TypeScript LSP, run npm ci in " .. config_dir .. " and restart Neovim.")
+  else
     vim.lsp.config("vtsls", {
       cmd = { node, script, "--stdio" },
       filetypes = ts_filetypes,
@@ -90,8 +95,6 @@ local function setup_servers()
       end,
     })
     vim.lsp.enable("vtsls")
-  else
-    missing(ts_filetypes, "TypeScript LSP requires Node.js 18+ on PATH or NVIM_NODE set to node.exe.")
   end
 
   require("lazydev").setup({ integrations = { lspconfig = false, cmp = false } })

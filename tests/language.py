@@ -38,7 +38,7 @@ def run(folder):
     (project / "tsconfig.json").write_text('{"compilerOptions":{"strict":true,"jsx":"preserve","allowJs":true}}')
     # Hoisted workspace SDK with an inner tsconfig. projectInfo below proves it was loaded.
     sdk = project.parent / "node_modules" / "typescript"
-    shutil.copytree(CONFIG / "vendor/vtsls/node_modules/typescript", sdk)
+    shutil.copytree(profile / "node_modules/typescript", sdk)
     (project / "catalog.ts").write_text(
         "export const catalog: { /** Inventory serial */ stellarBeacon: number } = { stellarBeacon: 7 };\n"
         "export function lookup(serial: number): string { return String(serial); }\n")
@@ -169,10 +169,10 @@ def run(folder):
         assert client("vtsls") == standalone.resolve()
         fallback = request("workspace/executeCommand", {"command": "typescript.tsserverRequest", "arguments": [
             "projectInfo", {"file": str(jsx), "needFileNameList": True}]})
-        bundled = profile / "vendor/vtsls/node_modules/typescript"
-        assert any(Path(f).resolve().is_relative_to(bundled) for f in fallback["body"]["fileNames"])
+        fallback_sdk = profile / "node_modules/typescript"
+        assert any(Path(f).resolve().is_relative_to(fallback_sdk) for f in fallback["body"]["fileNames"])
         assert lua("return #vim.lsp.get_clients({bufnr=0})")==1
-        print("Plain JSX uses file directory and bundled TypeScript SDK", flush=True)
+        print("Plain JSX uses file directory and config-local TypeScript SDK", flush=True)
         luafile = profile / "lua/config/probe.lua"
         luafile.write_text("local   number=1\n")
         edit(luafile)
