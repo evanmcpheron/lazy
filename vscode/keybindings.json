@@ -1,0 +1,554 @@
+[
+  {
+    "key": "space e",
+    "command": "workbench.action.closeSidebar",
+    "when": "explorerViewletFocus && !inputFocus"
+  },
+  {
+    "key": "ctrl+h",
+    "command": "workbench.action.navigateLeft",
+    "when": "editorTextFocus && neovim.init && neovim.mode == normal && editorLangId not in neovim.editorLangIdExclusions || filesExplorerFocus && !inputFocus"
+  },
+  {
+    "key": "ctrl+j",
+    "command": "workbench.action.navigateDown",
+    "when": "editorTextFocus && neovim.init && neovim.mode == normal && editorLangId not in neovim.editorLangIdExclusions || filesExplorerFocus && !inputFocus"
+  },
+  {
+    "key": "ctrl+k",
+    "command": "workbench.action.navigateUp",
+    "when": "editorTextFocus && neovim.init && neovim.mode == normal && editorLangId not in neovim.editorLangIdExclusions || filesExplorerFocus && !inputFocus"
+  },
+  {
+    "key": "ctrl+l",
+    "command": "workbench.action.navigateRight",
+    "when": "editorTextFocus && neovim.init && neovim.mode == normal && editorLangId not in neovim.editorLangIdExclusions || filesExplorerFocus && !inputFocus"
+  },
+  {
+    "key": "shift+h",
+    "command": "workbench.action.previousEditor",
+    "when": "editorTextFocus && neovim.init && neovim.mode == normal && editorLangId not in neovim.editorLangIdExclusions"
+  },
+  {
+    "key": "shift+l",
+    "command": "workbench.action.nextEditor",
+    "when": "editorTextFocus && neovim.init && neovim.mode == normal && editorLangId not in neovim.editorLangIdExclusions"
+  },
+  {
+    "key": "ctrl+w",
+    "command": "workbench.action.closeActiveEditor",
+    "when": "editorTextFocus"
+  },
+  {
+    "key": "j",
+    "command": "list.focusDown",
+    "when": "filesExplorerFocus && !inputFocus"
+  },
+  {
+    "key": "k",
+    "command": "list.focusUp",
+    "when": "filesExplorerFocus && !inputFocus"
+  },
+  {
+    "key": "l",
+    "command": "list.select",
+    "when": "filesExplorerFocus && !inputFocus"
+  },
+  {
+    "key": "h",
+    "command": "list.collapse",
+    "when": "filesExplorerFocus && !inputFocus"
+  },
+  {
+    "key": "backspace",
+    "command": "list.focusParent",
+    "when": "filesExplorerFocus && !inputFocus"
+  },
+  {
+    "key": "a",
+    "command": "explorer.newFile",
+    "when": "filesExplorerFocus && !inputFocus"
+  },
+  {
+    "key": "shift+a",
+    "command": "explorer.newFolder",
+    "when": "filesExplorerFocus && !inputFocus"
+  },
+  {
+    "key": "c",
+    "command": "filesExplorer.copy",
+    "when": "filesExplorerFocus && !inputFocus"
+  },
+  {
+    "key": "m",
+    "command": "filesExplorer.cut",
+    "when": "filesExplorerFocus && !inputFocus"
+  },
+  {
+    "key": "p",
+    "command": "filesExplorer.paste",
+    "when": "filesExplorerFocus && !inputFocus"
+  },
+  {
+    "key": "y",
+    "command": "copyFilePath",
+    "when": "filesExplorerFocus && !inputFocus"
+  },
+  {
+    "key": "u",
+    "command": "workbench.files.action.refreshFilesExplorer",
+    "when": "filesExplorerFocus && !inputFocus"
+  },
+  {
+    "key": "shift+z",
+    "command": "workbench.files.action.collapseExplorerFolders",
+    "when": "filesExplorerFocus && !inputFocus"
+  },
+  {
+    "key": "space /",
+    "command": "filesExplorer.findInFolder",
+    "when": "filesExplorerFocus && !inputFocus"
+  },
+  {
+    "key": "shift+p",
+    "command": "filesExplorer.openFilePreserveFocus",
+    "when": "filesExplorerFocus && !inputFocus"
+  },
+  {
+    "key": "r",
+    "command": "renameFile",
+    "when": "filesExplorerFocus && !inputFocus && !explorerResourceReadonly && !explorerResourceIsRoot"
+  },
+  {
+    "key": "d",
+    "command": "moveFileToTrash",
+    "when": "filesExplorerFocus && !inputFocus && !explorerResourceReadonly && !explorerResourceIsRoot"
+  },
+  {
+    "key": "space shift+e",
+    "command": "workbench.action.closeSidebar",
+    "when": "explorerViewletFocus && !inputFocus"
+  },
+  {
+    "key": "space f e",
+    "command": "workbench.action.closeSidebar",
+    "when": "explorerViewletFocus && !inputFocus"
+  },
+  {
+    "key": "space f shift+e",
+    "command": "workbench.action.closeSidebar",
+    "when": "explorerViewletFocus && !inputFocus"
+  },
+  {
+    "key": "ctrl+n",
+    "command": "workbench.action.quickOpenSelectNext",
+    "when": "inQuickOpen"
+  },
+  {
+    "key": "ctrl+p",
+    "command": "workbench.action.quickOpenSelectPrevious",
+    "when": "inQuickOpen"
+  },
+  {
+    "key": "ctrl+c",
+    "command": "workbench.action.closeQuickOpen",
+    "when": "inQuickOpen"
+  },
+  {
+    "key": "ctrl+v",
+    "command": "workbench.action.alternativeAcceptSelectedQuickOpenItem",
+    "when": "inQuickOpen"
+  },
+  {
+    "key": "ctrl+y",
+    "command": "acceptSelectedSuggestion",
+    "when": "editorTextFocus && suggestWidgetVisible && neovim.mode == insert"
+  },
+  {
+    "key": "ctrl+n",
+    "command": "selectNextSuggestion",
+    "when": "editorTextFocus && suggestWidgetVisible && neovim.mode == insert"
+  },
+  {
+    "key": "ctrl+p",
+    "command": "selectPrevSuggestion",
+    "when": "editorTextFocus && suggestWidgetVisible && neovim.mode == insert"
+  },
+  {
+    "key": "ctrl+e",
+    "command": "hideSuggestWidget",
+    "when": "editorTextFocus && suggestWidgetVisible && neovim.mode == insert"
+  },
+  {
+    "key": "ctrl+k",
+    "command": "editor.action.triggerParameterHints",
+    "when": "editorTextFocus && neovim.mode == insert"
+  },
+  {
+    "key": "ctrl+b",
+    "command": "editor.action.scrollUpHover",
+    "when": "editorHoverVisible && editorTextFocus"
+  },
+  {
+    "key": "ctrl+f",
+    "command": "editor.action.scrollDownHover",
+    "when": "editorHoverVisible && editorTextFocus"
+  },
+  {
+    "key": "ctrl+/",
+    "command": "workbench.action.terminal.toggleTerminal",
+    "when": "editorTextFocus && neovim.init && neovim.mode == normal && editorLangId not in neovim.editorLangIdExclusions || terminalFocus"
+  },
+  {
+    "key": "ctrl+shift+-",
+    "command": "workbench.action.terminal.toggleTerminal",
+    "when": "editorTextFocus && neovim.init && neovim.mode == normal && editorLangId not in neovim.editorLangIdExclusions || terminalFocus"
+  },
+  {
+    "key": "ctrl+up",
+    "command": "vscode-neovim.send",
+    "when": "editorTextFocus && neovim.init && (neovim.mode == normal || neovim.mode == visual) && editorLangId not in neovim.editorLangIdExclusions",
+    "args": "<C-Up>"
+  },
+  {
+    "key": "ctrl+down",
+    "command": "vscode-neovim.send",
+    "when": "editorTextFocus && neovim.init && (neovim.mode == normal || neovim.mode == visual) && editorLangId not in neovim.editorLangIdExclusions",
+    "args": "<C-Down>"
+  },
+  {
+    "key": "ctrl+left",
+    "command": "vscode-neovim.send",
+    "when": "editorTextFocus && neovim.init && (neovim.mode == normal || neovim.mode == visual) && editorLangId not in neovim.editorLangIdExclusions",
+    "args": "<C-Left>"
+  },
+  {
+    "key": "ctrl+right",
+    "command": "vscode-neovim.send",
+    "when": "editorTextFocus && neovim.init && (neovim.mode == normal || neovim.mode == visual) && editorLangId not in neovim.editorLangIdExclusions",
+    "args": "<C-Right>"
+  },
+  {
+    "key": "ctrl+a",
+    "command": "vscode-neovim.send",
+    "when": "editorTextFocus && neovim.init && (neovim.mode == normal || neovim.mode == visual) && editorLangId not in neovim.editorLangIdExclusions",
+    "args": "<C-a>"
+  },
+  {
+    "key": "ctrl+x",
+    "command": "vscode-neovim.send",
+    "when": "editorTextFocus && neovim.init && (neovim.mode == normal || neovim.mode == visual) && editorLangId not in neovim.editorLangIdExclusions",
+    "args": "<C-x>"
+  },
+  {
+    "key": "alt+j",
+    "command": "vscode-neovim.send",
+    "when": "editorTextFocus && neovim.init && (neovim.mode == normal || neovim.mode == visual) && editorLangId not in neovim.editorLangIdExclusions",
+    "args": "<M-j>"
+  },
+  {
+    "key": "alt+k",
+    "command": "vscode-neovim.send",
+    "when": "editorTextFocus && neovim.init && (neovim.mode == normal || neovim.mode == visual) && editorLangId not in neovim.editorLangIdExclusions",
+    "args": "<M-k>"
+  },
+  {
+    "key": "ctrl+s",
+    "command": "runCommands",
+    "when": "editorTextFocus && neovim.init",
+    "args": {
+      "commands": [
+        "vscode-neovim.escape",
+        {
+          "command": "vscode-neovim.lua",
+          "args": [
+            "require('vscode').action(vim.b.port_format_on_save == false and 'workbench.action.files.saveWithoutFormatting' or 'workbench.action.files.save')"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "key": "f",
+    "command": "workbench.action.quickOpen",
+    "when": "activeEditor == workbench.editors.gettingStartedInput && editorAreaFocus && !inputFocus && !inQuickOpen"
+  },
+  {
+    "key": "n",
+    "command": "workbench.action.files.newUntitledFile",
+    "when": "activeEditor == workbench.editors.gettingStartedInput && editorAreaFocus && !inputFocus && !inQuickOpen"
+  },
+  {
+    "key": "g",
+    "command": "workbench.action.findInFiles",
+    "when": "activeEditor == workbench.editors.gettingStartedInput && editorAreaFocus && !inputFocus && !inQuickOpen"
+  },
+  {
+    "key": "r",
+    "command": "workbench.action.quickOpen",
+    "when": "activeEditor == workbench.editors.gettingStartedInput && editorAreaFocus && !inputFocus && !inQuickOpen"
+  },
+  {
+    "key": "c",
+    "command": "workbench.action.openSettingsJson",
+    "when": "activeEditor == workbench.editors.gettingStartedInput && editorAreaFocus && !inputFocus && !inQuickOpen"
+  },
+  {
+    "key": "s",
+    "command": "workbench.action.openRecent",
+    "when": "activeEditor == workbench.editors.gettingStartedInput && editorAreaFocus && !inputFocus && !inQuickOpen"
+  },
+  {
+    "key": "l",
+    "command": "workbench.extensions.action.installedExtensions",
+    "when": "activeEditor == workbench.editors.gettingStartedInput && editorAreaFocus && !inputFocus && !inQuickOpen"
+  },
+  {
+    "key": "q",
+    "command": "workbench.action.closeActiveEditor",
+    "when": "activeEditor == workbench.editors.gettingStartedInput && editorAreaFocus && !inputFocus && !inQuickOpen"
+  },
+  {
+    "key": "g g",
+    "command": "list.focusFirst",
+    "when": "filesExplorerFocus && !inputFocus"
+  },
+  {
+    "key": "shift+g",
+    "command": "list.focusLast",
+    "when": "filesExplorerFocus && !inputFocus"
+  },
+  {
+    "key": "/",
+    "command": "list.find",
+    "when": "filesExplorerFocus && !inputFocus"
+  },
+  {
+    "key": "q",
+    "command": "workbench.action.closeSidebar",
+    "when": "filesExplorerFocus && !inputFocus"
+  },
+  {
+    "key": "ctrl+t",
+    "command": "openInIntegratedTerminal",
+    "when": "filesExplorerFocus && !inputFocus"
+  },
+  {
+    "key": "ctrl+v",
+    "command": "explorer.openToSide",
+    "when": "filesExplorerFocus && !inputFocus"
+  },
+  {
+    "key": "shift+/",
+    "command": "workbench.action.openGlobalKeybindings",
+    "when": "filesExplorerFocus && !inputFocus"
+  },
+  {
+    "key": "j",
+    "command": "list.focusDown",
+    "when": "focusedView == workbench.panel.markers.view && listFocus && !inputFocus"
+  },
+  {
+    "key": "shift+]",
+    "command": "list.focusDown",
+    "when": "focusedView == workbench.panel.markers.view && listFocus && !inputFocus"
+  },
+  {
+    "key": "k",
+    "command": "list.focusUp",
+    "when": "focusedView == workbench.panel.markers.view && listFocus && !inputFocus"
+  },
+  {
+    "key": "shift+[",
+    "command": "list.focusUp",
+    "when": "focusedView == workbench.panel.markers.view && listFocus && !inputFocus"
+  },
+  {
+    "key": "o",
+    "command": "problems.action.open",
+    "when": "focusedView == workbench.panel.markers.view && listFocus && !inputFocus"
+  },
+  {
+    "key": "enter",
+    "command": "problems.action.open",
+    "when": "focusedView == workbench.panel.markers.view && listFocus && !inputFocus"
+  },
+  {
+    "key": "ctrl+v",
+    "command": "problems.action.openToSide",
+    "when": "focusedView == workbench.panel.markers.view && listFocus && !inputFocus"
+  },
+  {
+    "key": "ctrl+s",
+    "command": "problems.action.openToSide",
+    "when": "focusedView == workbench.panel.markers.view && listFocus && !inputFocus"
+  },
+  {
+    "key": "q",
+    "command": "workbench.action.closePanel",
+    "when": "focusedView == workbench.panel.markers.view && listFocus && !inputFocus"
+  },
+  {
+    "key": "z o",
+    "command": "list.expand",
+    "when": "focusedView == workbench.panel.markers.view && listFocus && !inputFocus"
+  },
+  {
+    "key": "z c",
+    "command": "list.collapse",
+    "when": "focusedView == workbench.panel.markers.view && listFocus && !inputFocus"
+  },
+  {
+    "key": "z a",
+    "command": "list.toggleExpand",
+    "when": "focusedView == workbench.panel.markers.view && listFocus && !inputFocus"
+  },
+  {
+    "key": "z shift+m",
+    "command": "list.collapseAll",
+    "when": "focusedView == workbench.panel.markers.view && listFocus && !inputFocus"
+  },
+  {
+    "key": "g b",
+    "command": "workbench.actions.workbench.panel.markers.view.toggleActiveFile",
+    "when": "focusedView == workbench.panel.markers.view && listFocus && !inputFocus"
+  },
+  {
+    "key": "s",
+    "command": "problems.action.focusFilter",
+    "when": "focusedView == workbench.panel.markers.view && listFocus && !inputFocus"
+  },
+  {
+    "key": "r",
+    "command": "testing.runSelected",
+    "when": "focusedView == workbench.view.testing && listFocus && !inputFocus"
+  },
+  {
+    "key": "shift+r",
+    "command": "testing.runSelected",
+    "when": "focusedView == workbench.view.testing && listFocus && !inputFocus"
+  },
+  {
+    "key": "d",
+    "command": "testing.debugSelected",
+    "when": "focusedView == workbench.view.testing && listFocus && !inputFocus"
+  },
+  {
+    "key": "shift+d",
+    "command": "testing.debugSelected",
+    "when": "focusedView == workbench.view.testing && listFocus && !inputFocus"
+  },
+  {
+    "key": "a",
+    "command": "testing.debugSelected",
+    "when": "focusedView == workbench.view.testing && listFocus && !inputFocus"
+  },
+  {
+    "key": "i",
+    "command": "testing.editFocusedTest",
+    "when": "focusedView == workbench.view.testing && listFocus && !inputFocus"
+  },
+  {
+    "key": "u",
+    "command": "testing.cancelRun",
+    "when": "focusedView == workbench.view.testing && listFocus && !inputFocus"
+  },
+  {
+    "key": "o",
+    "command": "testing.showMostRecentOutput",
+    "when": "focusedView == workbench.view.testing && listFocus && !inputFocus"
+  },
+  {
+    "key": "shift+o",
+    "command": "testing.showMostRecentOutput",
+    "when": "focusedView == workbench.view.testing && listFocus && !inputFocus"
+  },
+  {
+    "key": "w",
+    "command": "testing.toggleContinuousRunForTest",
+    "when": "focusedView == workbench.view.testing && listFocus && !inputFocus"
+  },
+  {
+    "key": "e",
+    "command": "list.expand",
+    "when": "focusedView == workbench.view.testing && listFocus && !inputFocus"
+  },
+  {
+    "key": "shift+p",
+    "command": "list.focusParent",
+    "when": "focusedView == workbench.view.testing && listFocus && !inputFocus"
+  },
+  {
+    "key": "m",
+    "command": "list.toggleSelection",
+    "when": "focusedView == workbench.view.testing && listFocus && !inputFocus"
+  },
+  {
+    "key": "shift+m",
+    "command": "list.clear",
+    "when": "focusedView == workbench.view.testing && listFocus && !inputFocus"
+  },
+  {
+    "key": "j",
+    "command": "list.focusDown",
+    "when": "focusedView == workbench.view.testing && listFocus && !inputFocus"
+  },
+  {
+    "key": "k",
+    "command": "list.focusUp",
+    "when": "focusedView == workbench.view.testing && listFocus && !inputFocus"
+  },
+  {
+    "key": "ctrl+j",
+    "command": "workbench.action.quickOpenSelectNext",
+    "when": "inQuickOpen"
+  },
+  {
+    "key": "ctrl+k",
+    "command": "workbench.action.quickOpenSelectPrevious",
+    "when": "inQuickOpen"
+  },
+  {
+    "key": "ctrl+s",
+    "command": "workbench.action.alternativeAcceptSelectedQuickOpenItem",
+    "when": "inQuickOpen"
+  },
+  {
+    "key": "shift+enter",
+    "command": "vscode-neovim.send-cmdline",
+    "when": "neovim.init && neovim.mode == cmdline",
+    "args": "<S-CR>"
+  },
+  {
+    "key": "ctrl+s",
+    "command": "vscode-neovim.send-cmdline",
+    "when": "neovim.init && neovim.mode == cmdline",
+    "args": "<C-s>"
+  },
+  {
+    "key": "ctrl+n",
+    "command": "vscode-neovim.send-cmdline",
+    "when": "neovim.init && neovim.mode == cmdline",
+    "args": "<C-n>"
+  },
+  {
+    "key": "ctrl+p",
+    "command": "vscode-neovim.send-cmdline",
+    "when": "neovim.init && neovim.mode == cmdline",
+    "args": "<C-p>"
+  },
+  {
+    "key": "shift+h",
+    "command": "workbench.action.openSettings",
+    "when": "filesExplorerFocus && !inputFocus",
+    "args": "@id:files.exclude"
+  },
+  {
+    "key": "shift+i",
+    "command": "vscode-neovim.lua",
+    "when": "filesExplorerFocus && !inputFocus && neovim.init",
+    "args": [
+      "local v=require('vscode'); v.update_config('explorer.excludeGitIgnore',not v.get_config('explorer.excludeGitIgnore'),'global')"
+    ]
+  }
+]
